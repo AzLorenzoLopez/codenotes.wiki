@@ -1,1 +1,2 @@
-[jquery](jquery)
+ - [jquery](jquery)
+ - [making notes on github](making-notes-on-github)
